@@ -63,7 +63,7 @@
     </tr>
     <tr>
 		<td valign="top">
-            <h4>ChatGPT-ComposerFormatGuard <code>v1.0</code></h4>
+            <h4>ChatGPT-ComposerFormatGuard <code>v1.1</code></h4>
             <p><b>ChatGPT-输入格式保护</b></p>
             <p>[ English | 简体中文 ]</p>
             <a href='https://github.com/MehverSynRGB/ChatGPT-ComposerFormatGuard'><img src="https://img.shields.io/badge/-GitHub-181717?style=flat&amp;logo=github&amp;logoColor=white" referrerpolicy="no-referrer" alt="GitHub"></a> <a href='https://github.com/MehverSynRGB/ChatGPT-ComposerFormatGuard/raw/refs/heads/main/ChatGPT-ComposerFormatGuard.user.js'><img src="https://img.shields.io/badge/-📥-181717?style=flat&amp;logo=download&amp;logoColor=white" referrerpolicy="no-referrer" alt="GitHub"></a>
