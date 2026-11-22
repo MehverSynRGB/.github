@@ -230,6 +230,8 @@
 	            <a href='https://github.com/MehverSynRGB/HqPCB-MMImpedance'><img src="https://img.shields.io/badge/-GitHub-181717?style=flat&amp;logo=github&amp;logoColor=white" referrerpolicy="no-referrer" alt="GitHub"></a> <a href='https://github.com/MehverSynRGB/HqPCB-MMImpedance/raw/refs/heads/main/HqPCB-MMImpedance.user.js'><img src="https://img.shields.io/badge/-📥-181717?style=flat&amp;logo=download&amp;logoColor=white" referrerpolicy="no-referrer" alt="GitHub"></a>
 			<br>
 	            <a href='https://greasyfork.org/scripts/500629'><img src="https://img.shields.io/badge/-GreasyFork-670000?style=flat&amp;logo=tampermonkey&amp;logoColor=white" referrerpolicy="no-referrer" alt="GreasyFork"></a> <a href='https://update.greasyfork.org/scripts/500629/HqPCB-MMImpedance.user.js'><img src="https://img.shields.io/badge/-📥-670000?style=flat&amp;logo=download&amp;logoColor=white" referrerpolicy="no-referrer" alt="GreasyFork"></a>
+			<br>
+            <b><i><code>Archived: no longer maintained</code></i></b>
         </td>
         <td valign="top">
 	        	<h4>Costco-WarehouseHistoryDateFix <code>v1.0</code></h4>
@@ -238,6 +240,8 @@
 	            <a href='https://github.com/MehverSynRGB/Costco-WarehouseHistoryDateFix'><img src="https://img.shields.io/badge/-GitHub-181717?style=flat&amp;logo=github&amp;logoColor=white" referrerpolicy="no-referrer" alt="GitHub"></a> <a href='https://github.com/MehverSynRGB/Costco-WarehouseHistoryDateFix/raw/refs/heads/main/Costco-WarehouseHistoryDateFix.user.js'><img src="https://img.shields.io/badge/-📥-181717?style=flat&amp;logo=download&amp;logoColor=white" referrerpolicy="no-referrer" alt="GitHub"></a>
 			<br>
 	            <a href='https://greasyfork.org/scripts/601960'><img src="https://img.shields.io/badge/-GreasyFork-670000?style=flat&amp;logo=tampermonkey&amp;logoColor=white" referrerpolicy="no-referrer" alt="GreasyFork"></a> <a href='https://update.greasyfork.org/scripts/601960/Costco-WarehouseHistoryDateFix.user.js'><img src="https://img.shields.io/badge/-📥-670000?style=flat&amp;logo=download&amp;logoColor=white" referrerpolicy="no-referrer" alt="GreasyFork"></a>
+			<br>
+            <b><i><code>Archived: no longer maintained</code></i></b>
         </td>
     </tr>
 </table>
